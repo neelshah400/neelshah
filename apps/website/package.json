@@ -10,7 +10,9 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "catalog:"
+    "@neelshah400/schemas": "workspace:*",
+    "astro": "catalog:",
+    "smol-toml": "catalog:"
   },
   "devDependencies": {
     "@tailwindcss/vite": "catalog:",

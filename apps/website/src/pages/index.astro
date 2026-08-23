@@ -1,11 +1,16 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import Layout from "../layouts/Layout.astro";
+import { getResume } from "../lib/resume";
+
+const resume = await getResume();
 ---
 
 <Layout>
 	<main class="container">
 		<section id="about">
-			<h1 class="text-4xl font-bold tracking-tight sm:text-5xl">Neel Shah</h1>
+			<h1 class="text-4xl font-bold tracking-tight sm:text-5xl">
+				{resume.basics?.name}
+			</h1>
 			<p>TBA</p>
 		</section>
 
