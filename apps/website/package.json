@@ -10,7 +10,11 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@picocss/pico": "catalog:",
     "astro": "catalog:"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "catalog:",
+    "daisyui": "catalog:",
+    "tailwindcss": "catalog:"
   }
 }
