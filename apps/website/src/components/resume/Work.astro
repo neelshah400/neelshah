@@ -1,0 +1,15 @@
+---
+import type { Resume } from "@neelshah400/schemas/resume";
+
+interface Props {
+	heading: string;
+	work: Resume["work"];
+}
+
+const { heading, work } = Astro.props;
+---
+
+<section id="work">
+	<h2 class="text-2xl font-semibold tracking-tight">{heading}</h2>
+	<p>TBA</p>
+</section>

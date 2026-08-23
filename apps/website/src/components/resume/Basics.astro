@@ -1,0 +1,25 @@
+---
+import type { Resume } from "@neelshah400/schemas/resume";
+
+interface Props {
+	basics: Resume["basics"];
+}
+
+const { basics } = Astro.props;
+---
+
+<div class="hero min-h-screen bg-base-200">
+	<div class="hero-content text-center">
+		<div class="max-w-md">
+			{basics?.image && (
+				<div class="avatar py-6">
+					<div class="w-24 rounded-full">
+						<img alt={basics?.name} src={basics.image} />
+					</div>
+				</div>
+			)}
+			<h1 class="text-5xl font-bold">{basics?.name}</h1>
+			<p class="py-6">{basics?.label}</p>
+		</div>
+	</div>
+</div>

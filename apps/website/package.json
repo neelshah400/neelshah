@@ -15,6 +15,7 @@
     "smol-toml": "catalog:"
   },
   "devDependencies": {
+    "@catppuccin/daisyui": "catalog:",
     "@tailwindcss/vite": "catalog:",
     "daisyui": "catalog:",
     "tailwindcss": "catalog:"

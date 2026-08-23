@@ -1,4 +1,9 @@
 ---
+import Basics from "../components/resume/Basics.astro";
+import Education from "../components/resume/Education.astro";
+import Projects from "../components/resume/Projects.astro";
+import Skills from "../components/resume/Skills.astro";
+import Work from "../components/resume/Work.astro";
 import Layout from "../layouts/Layout.astro";
 import { getResume } from "../lib/resume";
 
@@ -6,32 +11,11 @@ const resume = await getResume();
 ---
 
 <Layout>
+	<Basics basics={resume.basics} />
 	<main class="container">
-		<section id="about">
-			<h1 class="text-4xl font-bold tracking-tight sm:text-5xl">
-				{resume.basics?.name}
-			</h1>
-			<p>TBA</p>
-		</section>
-
-		<section id="experience">
-			<h2 class="text-2xl font-semibold tracking-tight">Experience</h2>
-			<p>TBA</p>
-		</section>
-
-		<section id="education">
-			<h2 class="text-2xl font-semibold tracking-tight">Education</h2>
-			<p>TBA</p>
-		</section>
-
-		<section id="projects">
-			<h2 class="text-2xl font-semibold tracking-tight">Projects</h2>
-			<p>TBA</p>
-		</section>
-
-		<section id="skills">
-			<h2 class="text-2xl font-semibold tracking-tight">Skills</h2>
-			<p>TBA</p>
-		</section>
+		<Work heading="Experience" work={resume.work} />
+		<Education heading="Education" education={resume.education} />
+		<Projects heading="Projects" projects={resume.projects} />
+		<Skills heading="Skills" skills={resume.skills} />
 	</main>
 </Layout>

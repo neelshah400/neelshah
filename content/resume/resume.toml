@@ -3,6 +3,7 @@
 [basics]
 name = "Neel Shah"
 label = "Software Engineer"
+image = "https://www.neelshah.dev/avatar.png"
 location = { city = "New York", region = "NY", countryCode = "US" }
 phone = "+17329251305"
 email = "neelshah400@gmail.com"
